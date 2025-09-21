@@ -6,9 +6,66 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E13378C32E7D18A600B27AD0 /* GRPCCodeGen in Frameworks */ = {isa = PBXBuildFile; productRef = E13378C22E7D18A600B27AD0 /* GRPCCodeGen */; };
+		E13378C52E7D18A600B27AD0 /* GRPCCore in Frameworks */ = {isa = PBXBuildFile; productRef = E13378C42E7D18A600B27AD0 /* GRPCCore */; };
+		E13378C72E7D18A600B27AD0 /* GRPCInProcessTransport in Frameworks */ = {isa = PBXBuildFile; productRef = E13378C62E7D18A600B27AD0 /* GRPCInProcessTransport */; };
+		E13378CA2E7D199600B27AD0 /* SwiftProtobuf in Frameworks */ = {isa = PBXBuildFile; productRef = E13378C92E7D199600B27AD0 /* SwiftProtobuf */; };
+		E13378CC2E7D199600B27AD0 /* SwiftProtobufPluginLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = E13378CB2E7D199600B27AD0 /* SwiftProtobufPluginLibrary */; };
+		E13378CF2E7D19BA00B27AD0 /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = E13378CE2E7D19BA00B27AD0 /* AudioKit */; };
+		E13378D22E7D19C800B27AD0 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = E13378D12E7D19C800B27AD0 /* Alamofire */; };
+		E13378D72E7D19E200B27AD0 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = E13378D62E7D19E200B27AD0 /* SwiftyJSON */; };
+		E13378DA2E7D19F500B27AD0 /* CombineExt in Frameworks */ = {isa = PBXBuildFile; productRef = E13378D92E7D19F500B27AD0 /* CombineExt */; };
+		E13378DD2E7D1A0700B27AD0 /* KeychainSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E13378DC2E7D1A0700B27AD0 /* KeychainSwift */; };
+		E1CBFFD72E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E1CBFFCF2E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E1CBFFD42E7F65F4009E9FC1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E133788F2E7D171B00B27AD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1CBFFCE2E7F65F4009E9FC1;
+			remoteInfo = HinglishWisprKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E1CBFFD62E7F65F4009E9FC1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E1CBFFD72E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		E13378972E7D171B00B27AD0 /* HinglishWispr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HinglishWispr.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1CBFFCF2E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HinglishWisprKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E1CBFFD82E7F65F4009E9FC1 /* Exceptions for "HinglishWisprKeyboard" folder in "HinglishWisprKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ExtensionShared.swift,
+				Info.plist,
+			);
+			target = E1CBFFCE2E7F65F4009E9FC1 /* HinglishWisprKeyboard */;
+		};
+		E1CBFFE72E7F6BE0009E9FC1 /* Exceptions for "HinglishWisprKeyboard" folder in "HinglishWispr" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ExtensionShared.swift,
+			);
+			target = E13378962E7D171B00B27AD0 /* HinglishWispr */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E13378992E7D171B00B27AD0 /* HinglishWispr */ = {
@@ -16,10 +73,36 @@
 			path = HinglishWispr;
 			sourceTree = "<group>";
 		};
+		E1CBFFD02E7F65F4009E9FC1 /* HinglishWisprKeyboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E1CBFFE72E7F6BE0009E9FC1 /* Exceptions for "HinglishWisprKeyboard" folder in "HinglishWispr" target */,
+				E1CBFFD82E7F65F4009E9FC1 /* Exceptions for "HinglishWisprKeyboard" folder in "HinglishWisprKeyboard" target */,
+			);
+			path = HinglishWisprKeyboard;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E13378942E7D171B00B27AD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E13378D72E7D19E200B27AD0 /* SwiftyJSON in Frameworks */,
+				E13378CF2E7D19BA00B27AD0 /* AudioKit in Frameworks */,
+				E13378D22E7D19C800B27AD0 /* Alamofire in Frameworks */,
+				E13378C32E7D18A600B27AD0 /* GRPCCodeGen in Frameworks */,
+				E13378C52E7D18A600B27AD0 /* GRPCCore in Frameworks */,
+				E13378CC2E7D199600B27AD0 /* SwiftProtobufPluginLibrary in Frameworks */,
+				E13378DD2E7D1A0700B27AD0 /* KeychainSwift in Frameworks */,
+				E13378C72E7D18A600B27AD0 /* GRPCInProcessTransport in Frameworks */,
+				E13378DA2E7D19F500B27AD0 /* CombineExt in Frameworks */,
+				E13378CA2E7D199600B27AD0 /* SwiftProtobuf in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1CBFFCC2E7F65F4009E9FC1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +116,7 @@
 			isa = PBXGroup;
 			children = (
 				E13378992E7D171B00B27AD0 /* HinglishWispr */,
+				E1CBFFD02E7F65F4009E9FC1 /* HinglishWisprKeyboard */,
 				E13378982E7D171B00B27AD0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +125,7 @@
 			isa = PBXGroup;
 			children = (
 				E13378972E7D171B00B27AD0 /* HinglishWispr.app */,
+				E1CBFFCF2E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,20 +140,54 @@
 				E13378932E7D171B00B27AD0 /* Sources */,
 				E13378942E7D171B00B27AD0 /* Frameworks */,
 				E13378952E7D171B00B27AD0 /* Resources */,
+				E1CBFFD62E7F65F4009E9FC1 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				E1CBFFD52E7F65F4009E9FC1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				E13378992E7D171B00B27AD0 /* HinglishWispr */,
 			);
 			name = HinglishWispr;
 			packageProductDependencies = (
+				E13378C22E7D18A600B27AD0 /* GRPCCodeGen */,
+				E13378C42E7D18A600B27AD0 /* GRPCCore */,
+				E13378C62E7D18A600B27AD0 /* GRPCInProcessTransport */,
+				E13378C92E7D199600B27AD0 /* SwiftProtobuf */,
+				E13378CB2E7D199600B27AD0 /* SwiftProtobufPluginLibrary */,
+				E13378CE2E7D19BA00B27AD0 /* AudioKit */,
+				E13378D12E7D19C800B27AD0 /* Alamofire */,
+				E13378D62E7D19E200B27AD0 /* SwiftyJSON */,
+				E13378D92E7D19F500B27AD0 /* CombineExt */,
+				E13378DC2E7D1A0700B27AD0 /* KeychainSwift */,
 			);
 			productName = HinglishWispr;
 			productReference = E13378972E7D171B00B27AD0 /* HinglishWispr.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E1CBFFCE2E7F65F4009E9FC1 /* HinglishWisprKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1CBFFD92E7F65F4009E9FC1 /* Build configuration list for PBXNativeTarget "HinglishWisprKeyboard" */;
+			buildPhases = (
+				E1CBFFCB2E7F65F4009E9FC1 /* Sources */,
+				E1CBFFCC2E7F65F4009E9FC1 /* Frameworks */,
+				E1CBFFCD2E7F65F4009E9FC1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E1CBFFD02E7F65F4009E9FC1 /* HinglishWisprKeyboard */,
+			);
+			name = HinglishWisprKeyboard;
+			packageProductDependencies = (
+			);
+			productName = HinglishWisprKeyboard;
+			productReference = E1CBFFCF2E7F65F4009E9FC1 /* HinglishWisprKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +202,9 @@
 					E13378962E7D171B00B27AD0 = {
 						CreatedOnToolsVersion = 16.4;
 					};
+					E1CBFFCE2E7F65F4009E9FC1 = {
+						CreatedOnToolsVersion = 16.4;
+					};
 				};
 			};
 			buildConfigurationList = E13378922E7D171B00B27AD0 /* Build configuration list for PBXProject "HinglishWispr" */;
@@ -94,18 +216,35 @@
 			);
 			mainGroup = E133788E2E7D171B00B27AD0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E13378C12E7D18A600B27AD0 /* XCRemoteSwiftPackageReference "grpc-swift" */,
+				E13378C82E7D199600B27AD0 /* XCRemoteSwiftPackageReference "swift-protobuf" */,
+				E13378CD2E7D19BA00B27AD0 /* XCRemoteSwiftPackageReference "AudioKit" */,
+				E13378D02E7D19C800B27AD0 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				E13378D52E7D19E200B27AD0 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+				E13378D82E7D19F500B27AD0 /* XCRemoteSwiftPackageReference "CombineExt" */,
+				E13378DB2E7D1A0700B27AD0 /* XCRemoteSwiftPackageReference "keychain-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E13378982E7D171B00B27AD0 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				E13378962E7D171B00B27AD0 /* HinglishWispr */,
+				E1CBFFCE2E7F65F4009E9FC1 /* HinglishWisprKeyboard */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		E13378952E7D171B00B27AD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1CBFFCD2E7F65F4009E9FC1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +261,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E1CBFFCB2E7F65F4009E9FC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E1CBFFD52E7F65F4009E9FC1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1CBFFCE2E7F65F4009E9FC1 /* HinglishWisprKeyboard */;
+			targetProxy = E1CBFFD42E7F65F4009E9FC1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		E13378A02E7D171D00B27AD0 /* Debug */ = {
@@ -256,6 +410,8 @@
 				DEVELOPMENT_TEAM = 9X4LFXMHM4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "HinglishWispr needs access to your microphone to record and transcribe your speech in real-time for Indian languages including Hindi, Hinglish, Punjabi, Gujarati, and Marathi.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "HinglishWispr uses speech recognition to convert your voice to text in multiple Indian languages. This enables accurate real-time transcription of your speech.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -279,11 +435,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HinglishWispr/HinglishWisprRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 9X4LFXMHM4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "HinglishWispr needs access to your microphone to record and transcribe your speech in real-time for Indian languages including Hindi, Hinglish, Punjabi, Gujarati, and Marathi.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "HinglishWispr uses speech recognition to convert your voice to text in multiple Indian languages. This enables accurate real-time transcription of your speech.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -296,6 +456,52 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Praveenkumar.HinglishWispr;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E1CBFFDA2E7F65F4009E9FC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9X4LFXMHM4;
+				INFOPLIST_FILE = HinglishWisprKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Praveenkumar.HinglishWispr.HinglishWisprKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1CBFFDB2E7F65F4009E9FC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HinglishWisprKeyboard/HinglishWisprKeyboardRelease.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9X4LFXMHM4;
+				INFOPLIST_FILE = HinglishWisprKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Praveenkumar.HinglishWispr.HinglishWisprKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -323,7 +529,128 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		E1CBFFD92E7F65F4009E9FC1 /* Build configuration list for PBXNativeTarget "HinglishWisprKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1CBFFDA2E7F65F4009E9FC1 /* Debug */,
+				E1CBFFDB2E7F65F4009E9FC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E13378C12E7D18A600B27AD0 /* XCRemoteSwiftPackageReference "grpc-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/grpc/grpc-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.2.3;
+			};
+		};
+		E13378C82E7D199600B27AD0 /* XCRemoteSwiftPackageReference "swift-protobuf" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-protobuf.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.31.1;
+			};
+		};
+		E13378CD2E7D19BA00B27AD0 /* XCRemoteSwiftPackageReference "AudioKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.6.5;
+			};
+		};
+		E13378D02E7D19C800B27AD0 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		E13378D52E7D19E200B27AD0 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		E13378D82E7D19F500B27AD0 /* XCRemoteSwiftPackageReference "CombineExt" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CombineCommunity/CombineExt";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.1;
+			};
+		};
+		E13378DB2E7D1A0700B27AD0 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/evgenyneu/keychain-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 24.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E13378C22E7D18A600B27AD0 /* GRPCCodeGen */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378C12E7D18A600B27AD0 /* XCRemoteSwiftPackageReference "grpc-swift" */;
+			productName = GRPCCodeGen;
+		};
+		E13378C42E7D18A600B27AD0 /* GRPCCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378C12E7D18A600B27AD0 /* XCRemoteSwiftPackageReference "grpc-swift" */;
+			productName = GRPCCore;
+		};
+		E13378C62E7D18A600B27AD0 /* GRPCInProcessTransport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378C12E7D18A600B27AD0 /* XCRemoteSwiftPackageReference "grpc-swift" */;
+			productName = GRPCInProcessTransport;
+		};
+		E13378C92E7D199600B27AD0 /* SwiftProtobuf */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378C82E7D199600B27AD0 /* XCRemoteSwiftPackageReference "swift-protobuf" */;
+			productName = SwiftProtobuf;
+		};
+		E13378CB2E7D199600B27AD0 /* SwiftProtobufPluginLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378C82E7D199600B27AD0 /* XCRemoteSwiftPackageReference "swift-protobuf" */;
+			productName = SwiftProtobufPluginLibrary;
+		};
+		E13378CE2E7D19BA00B27AD0 /* AudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378CD2E7D19BA00B27AD0 /* XCRemoteSwiftPackageReference "AudioKit" */;
+			productName = AudioKit;
+		};
+		E13378D12E7D19C800B27AD0 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378D02E7D19C800B27AD0 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		E13378D62E7D19E200B27AD0 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378D52E7D19E200B27AD0 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		E13378D92E7D19F500B27AD0 /* CombineExt */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378D82E7D19F500B27AD0 /* XCRemoteSwiftPackageReference "CombineExt" */;
+			productName = CombineExt;
+		};
+		E13378DC2E7D1A0700B27AD0 /* KeychainSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13378DB2E7D1A0700B27AD0 /* XCRemoteSwiftPackageReference "keychain-swift" */;
+			productName = KeychainSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E133788F2E7D171B00B27AD0 /* Project object */;
 }
